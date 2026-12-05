@@ -1,0 +1,17 @@
+# ملفات البناء الخاصة بـ Maven
+target/
+
+# ملفات NetBeans المؤقتة والخاصة بالجهاز
+build/
+dist/
+nbproject/private/
+
+# ملفات الكود المترجمة والسجلات
+*.class
+*.jar
+*.war
+*.log
+
+# بيانات الاتصال والملفات السرية المحلية
+.env
+*.properties.local
