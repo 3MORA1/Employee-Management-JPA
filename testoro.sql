@@ -1,11 +1,3 @@
---
--- PostgreSQL database dump
---
-
-\restrict Qyya4dUKc42Q3814Mw1RpIEfL3e6ToPfKqYsvgnDAPUbLu6lxTTjXh1CjkMZRMr
-
--- Dumped from database version 19.0
--- Dumped by pg_dump version 19.0
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -152,16 +144,11 @@ CREATE SEQUENCE public.empskillo_id_seq
 
 ALTER SEQUENCE public.empskillo_id_seq OWNER TO postgres;
 
---
--- Name: empskillo_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
---
 
 ALTER SEQUENCE public.empskillo_id_seq OWNED BY public.empskillo.id;
 
 
---
--- Name: por; Type: TABLE; Schema: public; Owner: postgres
---
+
 
 CREATE TABLE public.por (
     id bigint NOT NULL,
@@ -172,9 +159,6 @@ CREATE TABLE public.por (
 
 ALTER TABLE public.por OWNER TO postgres;
 
---
--- Name: por_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
---
 
 CREATE SEQUENCE public.por_id_seq
     START WITH 1
@@ -193,9 +177,6 @@ ALTER SEQUENCE public.por_id_seq OWNER TO postgres;
 ALTER SEQUENCE public.por_id_seq OWNED BY public.por.id;
 
 
---
--- Name: skillo; Type: TABLE; Schema: public; Owner: postgres
---
 
 CREATE TABLE public.skillo (
     id bigint NOT NULL,
@@ -205,9 +186,6 @@ CREATE TABLE public.skillo (
 
 ALTER TABLE public.skillo OWNER TO postgres;
 
---
--- Name: skillo_id_seq; Type: SEQUENCE; Schema: public; Owner: postgres
---
 
 CREATE SEQUENCE public.skillo_id_seq
     START WITH 1
@@ -268,9 +246,7 @@ ALTER TABLE ONLY public.por ALTER COLUMN id SET DEFAULT nextval('public.por_id_s
 ALTER TABLE ONLY public.skillo ALTER COLUMN id SET DEFAULT nextval('public.skillo_id_seq'::regclass);
 
 
---
--- Data for Name: dept; Type: TABLE DATA; Schema: public; Owner: postgres
---
+
 
 COPY public.dept (id, depno, name) FROM stdin;
 1	6	Human resources
@@ -296,9 +272,6 @@ COPY public.dept (id, depno, name) FROM stdin;
 \.
 
 
---
--- Data for Name: emp; Type: TABLE DATA; Schema: public; Owner: postgres
---
 
 COPY public.emp (id, emp_name, emp_salary) FROM stdin;
 1	omar	5000
@@ -495,17 +468,7 @@ ALTER TABLE ONLY public.skillo
     ADD CONSTRAINT skillo_pkey PRIMARY KEY (id);
 
 
---
--- Name: por uk_o0rlmgf67i4gx5wnh2em9lo8j; Type: CONSTRAINT; Schema: public; Owner: postgres
---
-
 ALTER TABLE ONLY public.por
     ADD CONSTRAINT uk_o0rlmgf67i4gx5wnh2em9lo8j UNIQUE (name2);
 
-
---
--- PostgreSQL database dump complete
---
-
-\unrestrict Qyya4dUKc42Q3814Mw1RpIEfL3e6ToPfKqYsvgnDAPUbLu6lxTTjXh1CjkMZRMr
 
